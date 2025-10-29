@@ -1,5 +1,5 @@
 {
-  "name": "@sylphlab/filesystem-mcp",
+  "name": "@iflow-mcp/filesystem-mcp",
   "version": "0.5.9",
   "description": "An MCP server providing filesystem tools relative to a project root.",
   "type": "module",
@@ -104,6 +104,7 @@
     "prettier": "^3.5.3",
     "rimraf": "^5.0.10",
     "standard-version": "^9.5.0",
+    "tsup": "^8.5.0",
     "typedoc": "^0.28.2",
     "typedoc-plugin-markdown": "^4.6.2",
     "typescript": "^5.8.3",
